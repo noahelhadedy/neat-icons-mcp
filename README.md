@@ -73,3 +73,7 @@ The official MCP Registry as `com.neaticons/icons`.
 ## Support
 
 hello@djectstudio.com · Made by [DjectStudio](https://djectstudio.com)
+
+## License
+
+The code and config in this repo are MIT licensed, see [LICENSE](LICENSE). The icons themselves are covered by the [Neat Icons license](https://neaticons.com).
